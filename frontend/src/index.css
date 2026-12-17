@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  @apply bg-voxera-navy text-white antialiased;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-voxera-charcoal;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-voxera-blue/50 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-voxera-blue;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-voxera-charcoal/80 backdrop-blur-lg border border-voxera-blue/20;
+  }
+  .glass-strong {
+    @apply bg-voxera-charcoal/95 backdrop-blur-xl border border-voxera-blue/30;
+  }
+}

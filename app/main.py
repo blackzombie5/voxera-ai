@@ -7,7 +7,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api.routers import auth, conversations, customers, orders, tickets, knowledge, health
+from app.api.routers import auth, conversations, customers, orders, tickets, knowledge, health, settings
 from app.config import get_settings
 
 logger = logging.getLogger("voxera")

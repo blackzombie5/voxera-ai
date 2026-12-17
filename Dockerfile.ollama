@@ -1,0 +1,13 @@
+# Dockerfile.ollama — Ollama LLM Service for Render
+FROM ollama/ollama:latest
+
+# Pre-pull the model during build so it's ready at startup
+# Note: This increases build time but ensures model availability
+RUN ollama serve & \
+    sleep 10 && \
+    ollama pull qwen3:8b && \
+    pkill ollama
+
+EXPOSE 11434
+
+ENTRYPOINT ["ollama", "serve"]
